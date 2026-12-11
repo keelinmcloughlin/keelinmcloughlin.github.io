@@ -64,7 +64,8 @@ h1{font-size:clamp(2.3rem,6vw,4rem);font-weight:700;line-height:1.12;margin-bott
 h1 .hl{position:relative;white-space:nowrap}
 h1 .hl::after{content:"";position:absolute;left:-2%;right:-2%;bottom:6%;height:34%;z-index:-1;border-radius:8px;
   background:linear-gradient(90deg,var(--pink-soft),#e9dcfc);transform:rotate(-1.2deg)}
-.hero p{color:var(--muted);max-width:620px;margin:0 auto 30px;font-size:1.06rem;text-wrap:pretty}
+.hero p{color:var(--muted);max-width:620px;margin:0 auto 30px;font-size:1.06rem;text-wrap:balance}
+@media(max-width:600px){.hero p .br-wide{display:none}}
 .hero p b{color:var(--deep)}
 .cta-row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
 .btn{display:inline-block;text-decoration:none;border-radius:999px;padding:12px 28px;font-size:.97rem;font-weight:700;
@@ -155,12 +156,8 @@ h2 .squig{position:absolute;left:8%;right:8%;bottom:-12px;height:10px}
 .wiggle:hover{animation:wiggle .5s ease-in-out}
 @keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-2deg)}75%{transform:rotate(2deg)}}
 
-/* ---------- about ---------- */
-.about-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:28px}
-@media(max-width:800px){.about-grid{grid-template-columns:1fr}}
-.about-grid .txt p{color:var(--muted);margin-bottom:14px}
-.about-grid .txt b{color:var(--deep)}
-.contact-card{background:var(--card);border:2px solid #eee4fb;border-radius:26px;padding:28px;height:fit-content;
+/* ---------- say hi ---------- */
+.contact-card{max-width:440px;margin:30px auto 0;background:var(--card);border:2px solid #eee4fb;border-radius:26px;padding:28px;height:fit-content;
   box-shadow:0 8px 30px rgba(124,92,212,.10);transform:rotate(.5deg);position:relative}
 .peeker{position:absolute;top:-29px;right:26px}
 .contact-card h3{font-size:1.15rem;margin-bottom:14px}
@@ -214,7 +211,6 @@ footer .script{font-size:1.4rem;color:var(--deep)}
   <div class="links">
     <a href="#projects">projects</a>
     <a href="#stage">at the piano</a>
-    <a href="#about">about</a>
     <a href="#contact">say hi</a>
   </div>
 </nav>
@@ -222,7 +218,7 @@ footer .script{font-size:1.4rem;color:var(--deep)}
 <!-- ============ HERO ============ -->
 <header class="hero">
   <h1 class="hello script">hi, i'm keelin</h1>
-  <p>Classical pianist, graduate of the <b>Boyer College of Music</b> and of <b>INSEAD's Master in Management</b>, interested in marketing strategy.</p>
+  <p>Classically trained pianist, graduate of the<br class="br-wide"> <b>Boyer College of Music</b> and of <b>INSEAD's Master in Management</b>,<br class="br-wide"> now interested in marketing strategy roles.</p>
   <div class="cta-row">
     <a class="btn primary" href="#projects">see my work</a>
   </div>
@@ -398,23 +394,15 @@ footer .script{font-size:1.4rem;color:var(--deep)}
   </div>
 </section>
 
-<!-- ============ ABOUT ============ -->
-<section id="about">
-  <div class="sec-head"><h2>About<svg class="squig" viewBox="0 0 120 10" preserveAspectRatio="none"><path d="M2 6 Q 12 1, 24 6 T 46 6 T 68 6 T 90 6 T 114 5" fill="none" stroke="#f2c76e" stroke-width="3.5" stroke-linecap="round"/></svg></h2></div>
-  <div class="about-grid" style="margin-top:26px">
-    <div class="txt">
-      <p>I trained as a classical pianist at the <b>Boyer College of Music</b>, then carried the same discipline (pattern, structure, endless practice) into business school. At <b>INSEAD</b> I studied what makes brands beloved, what makes audiences care, and how good ideas actually get executed.</p>
-      <p>I'm happiest turning research into <b>clear, visual stories</b> that teams can act on, whether that's a brand-strategy study, an audience analysis, or short-form <b>content I create myself on TikTok</b>.</p>
-      <p>I'm also thoroughly global: I've lived, worked and studied across <b>the US, France, Singapore, Japan and Korea</b>, and I'm at my best on international teams and projects. Currently looking for roles in <b>comms, marketing and strategy</b> across industries, though music will always be my soft spot.</p>
-    </div>
-    <div class="contact-card" id="contact">
-      <svg class="peeker" width="52" height="30" viewBox="0 0 52 30" aria-hidden="true"><path d="M6 30 Q6 8 26 8 Q46 8 46 30 Z" fill="#cfe6c4" stroke="#b3d3a4" stroke-width="1.6"/><circle cx="19" cy="20" r="1.7" fill="#42603a"/><circle cx="33" cy="20" r="1.7" fill="#42603a"/><path d="M23 24.5 q3 2.2 6 0" stroke="#42603a" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg>
-      <h3>say hi</h3>
-      <a href="mailto:keelin.mcloughlin@insead.edu"><b>Email</b> · keelin.mcloughlin@insead.edu</a>
-      <a href="https://github.com/keelinmcloughlin" target="_blank"><b>GitHub</b> · keelinmcloughlin</a>
-      <a href="https://www.tiktok.com/@keel1510" target="_blank"><b>TikTok</b> · @keel1510</a>
-      <a href="https://www.linkedin.com/in/keelin-mcloughlin" target="_blank"><b>LinkedIn</b> · keelin-mcloughlin</a>
-    </div>
+<!-- ============ SAY HI ============ -->
+<section>
+  <div class="contact-card" id="contact">
+    <svg class="peeker" width="52" height="30" viewBox="0 0 52 30" aria-hidden="true"><path d="M6 30 Q6 8 26 8 Q46 8 46 30 Z" fill="#cfe6c4" stroke="#b3d3a4" stroke-width="1.6"/><circle cx="19" cy="20" r="1.7" fill="#42603a"/><circle cx="33" cy="20" r="1.7" fill="#42603a"/><path d="M23 24.5 q3 2.2 6 0" stroke="#42603a" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg>
+    <h3>say hi</h3>
+    <a href="mailto:keelin.mcloughlin@insead.edu"><b>Email</b> · keelin.mcloughlin@insead.edu</a>
+    <a href="https://github.com/keelinmcloughlin" target="_blank"><b>GitHub</b> · keelinmcloughlin</a>
+    <a href="https://www.tiktok.com/@keel1510" target="_blank"><b>TikTok</b> · @keel1510</a>
+    <a href="https://www.linkedin.com/in/keelin-mcloughlin" target="_blank"><b>LinkedIn</b> · keelin-mcloughlin</a>
   </div>
 </section>
 
